@@ -1,5 +1,5 @@
-## Sign Up for the free OPM account
+## 1) Sign Up for the free OPM account
 
-## Create package description (package.json)
+## 2) Create package description (package.json)
 
-## Upload your packaged code
+## 3) Upload your packaged code
